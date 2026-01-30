@@ -1,38 +1,66 @@
-.App {
+body{
+  background-color: darkgray;
+}
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fafafa;
+}
+
+.title {
   text-align: center;
+  margin-bottom: 15px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.ascii , .binary {
+  position: relative;
+  font-size: 1.17em;
+  font-weight: bold;
+  margin-top: 20px;
+  margin-bottom: 10px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+
+
+.textarea {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  resize: none;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.textarea:focus {
+  outline: none;
+  border-color: #4a90e2;
 }
 
-.App-link {
-  color: #61dafb;
+.output {
+  min-height: 40px;
+  padding: 10px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: monospace;
+  word-break: break-all;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.copyAsciiButton{
+  position: absolute;
+  top: -2px;
+  right: 5px;
+  cursor: pointer;
+}
+
+.copyBinaryButton{
+  position: absolute;
+  top: -2px;
+  right: 5px;
+  cursor: pointer;
 }
